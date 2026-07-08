@@ -14,7 +14,7 @@ export function AnnouncementBar() {
           {announcementText}
           <Link
             href="/shop?sale=true"
-            className="ml-2 font-semibold text-secondary underline-offset-2 transition-colors hover:underline"
+            className="ml-2 font-semibold text-accent underline-offset-2 transition-colors hover:underline"
           >
             Shop Deals →
           </Link>

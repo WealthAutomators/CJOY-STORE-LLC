@@ -11,7 +11,7 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://castaldoenterprisesllc.com";
+const siteUrl = "https://cjoystorellc.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

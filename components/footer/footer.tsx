@@ -7,9 +7,9 @@ import { Separator } from "@/components/ui/separator";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-white">
-      <Container className="py-20 md:py-24">
-        <div className="mb-16">
+    <footer className="bg-white">
+      <Container className="py-20 md:py-28">
+        <div className="mb-16 max-w-md">
           <Image
             src="/logo/logo.svg"
             alt={company.name}
@@ -17,14 +17,14 @@ export function Footer() {
             height={48}
             className="h-10 w-auto"
           />
-          <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground md:text-base">
+          <p className="mt-5 text-sm leading-relaxed text-muted-foreground md:text-base">
             {company.tagline}
           </p>
         </div>
 
-        <div className="grid gap-12 sm:grid-cols-3 lg:gap-20">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16">
           <div>
-            <h3 className="mb-6 text-[11px] font-medium uppercase tracking-[0.2em] text-foreground">
+            <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
               Shop
             </h3>
             <ul className="space-y-3.5">
@@ -32,7 +32,7 @@ export function Footer() {
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-secondary"
+                    className="text-sm text-muted-foreground transition-colors hover:text-primary"
                   >
                     {link.label}
                   </Link>
@@ -42,15 +42,15 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-6 text-[11px] font-medium uppercase tracking-[0.2em] text-foreground">
-              Support
+            <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
+              Customer Care
             </h3>
             <ul className="space-y-3.5">
-              {footerLinks.support.map((link) => (
+              {footerLinks.customerCare.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-secondary"
+                    className="text-sm text-muted-foreground transition-colors hover:text-primary"
                   >
                     {link.label}
                   </Link>
@@ -60,7 +60,25 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-6 text-[11px] font-medium uppercase tracking-[0.2em] text-foreground">
+            <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
+              Policies
+            </h3>
+            <ul className="space-y-3.5">
+              {footerLinks.policies.map((link) => (
+                <li key={link.label}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-muted-foreground transition-colors hover:text-primary"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
               Contact
             </h3>
             <ul className="space-y-3.5 text-sm text-muted-foreground">
@@ -68,13 +86,13 @@ export function Footer() {
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="transition-colors hover:text-secondary"
+                    className="transition-colors hover:text-primary"
                   >
                     {link.label}
                   </Link>
                 </li>
               ))}
-              <li className="pt-2">
+              <li className="pt-2 leading-relaxed">
                 {company.address.street}
                 <br />
                 {company.address.city}, {company.address.state}
@@ -82,7 +100,7 @@ export function Footer() {
               <li>
                 <a
                   href={`mailto:${company.email}`}
-                  className="transition-colors hover:text-secondary"
+                  className="transition-colors hover:text-primary"
                 >
                   {company.email}
                 </a>
@@ -92,7 +110,7 @@ export function Footer() {
         </div>
       </Container>
 
-      <Separator />
+      <Separator className="opacity-60" />
 
       <Container className="flex flex-col items-center justify-between gap-4 py-8 sm:flex-row">
         <p className="text-sm text-muted-foreground">{company.copyright}</p>

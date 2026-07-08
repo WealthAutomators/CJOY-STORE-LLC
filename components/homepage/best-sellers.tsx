@@ -5,6 +5,7 @@ import { bestSellerTabs, homepageBestsellerSlugs } from "@/data/homepage";
 import { getBestsellerProducts, getProductsBySlugs } from "@/data/products";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { Carousel } from "@/components/ui/carousel";
 import { ProductCard } from "@/components/product/product-card";
 import { cn } from "@/lib/utils";
 
@@ -16,12 +17,16 @@ export function BestSellers() {
   const filtered =
     activeTab === "all"
       ? curatedBestsellers
-      : bestsellers.filter((p) => p.categorySlug === activeTab).slice(0, 4);
+      : bestsellers.filter((p) => p.categorySlug === activeTab).slice(0, 8);
 
   return (
-    <section className="py-20 md:py-28">
+    <section className="bg-muted/30 py-20 md:py-28">
       <Container>
-        <SectionHeading title="Best Sellers" viewMoreLink="/best-sellers" />
+        <SectionHeading
+          title="Best Sellers"
+          subtitle="Customer favorites across the store — shop the pieces everyone loves."
+          viewMoreLink="/best-sellers"
+        />
 
         <div className="mb-10 flex flex-wrap gap-2">
           {bestSellerTabs.map((tab) => (
@@ -29,10 +34,10 @@ export function BestSellers() {
               key={tab.slug}
               onClick={() => setActiveTab(tab.slug)}
               className={cn(
-                "rounded-[6px] px-5 py-2 text-sm font-medium transition-colors",
+                "rounded-full px-5 py-2 text-sm font-medium transition-colors",
                 activeTab === tab.slug
                   ? "bg-primary text-white"
-                  : "bg-muted text-muted-foreground hover:text-foreground"
+                  : "bg-white text-muted-foreground hover:text-foreground"
               )}
             >
               {tab.label}
@@ -40,11 +45,11 @@ export function BestSellers() {
           ))}
         </div>
 
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-6">
+        <Carousel slidesToShow={4} className="px-8">
           {filtered.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
-        </div>
+        </Carousel>
       </Container>
     </section>
   );

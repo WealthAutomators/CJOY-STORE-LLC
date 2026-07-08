@@ -9,12 +9,12 @@ export const faqItems = [
   {
     question: "Do you offer free shipping?",
     answer:
-      "Yes. We offer free standard shipping on all orders over $75 within the contiguous United States. Orders under $75 have a flat rate of $9.99. Express shipping is available at checkout for $14.99.",
+      "Yes. We offer free standard shipping on all orders over $50 within the contiguous United States. Orders under $50 have a flat rate of $9.99. Express shipping is available at checkout for $14.99.",
   },
   {
     question: "How long does shipping take?",
     answer:
-      "Standard shipping delivers in 3–5 business days. Express shipping delivers in 1–2 business days. Orders placed before 2pm EST on business days ship the same day. You'll receive a tracking number via email once your order ships.",
+      "Standard shipping delivers in 3–5 business days. Express shipping delivers in 1–2 business days. Orders placed before 2pm CST on business days ship the same day. You'll receive a tracking number via email once your order ships.",
   },
   {
     question: "What is your return policy?",
@@ -48,7 +48,7 @@ export const faqItems = [
   },
   {
     question: "How can I contact customer support?",
-    answer: `Our support team is available Monday through Friday, 9am–6pm EST. Email us at ${company.email} or use the contact form on our website. We typically respond within one business day.`,
+    answer: `Our support team is available Monday through Friday, 9am–6pm CST. Email us at ${company.email} or use the contact form on our website. We typically respond within one business day.`,
   },
 ];
 
@@ -59,13 +59,13 @@ export const shippingPolicy = {
     {
       title: "Processing Time",
       content:
-        "Orders are processed within 1–2 business days. Orders placed before 2:00 PM EST Monday through Friday ship the same day. Orders placed on weekends or holidays ship the next business day.",
+        "Orders are processed within 1–2 business days. Orders placed before 2:00 PM CST Monday through Friday ship the same day. Orders placed on weekends or holidays ship the next business day.",
     },
     {
       title: "Shipping Methods & Rates",
       content: "",
       list: [
-        "Standard Shipping (3–5 business days): $9.99 — FREE on orders over $75",
+        "Standard Shipping (3–5 business days): $9.99 — FREE on orders over $50",
         "Express Shipping (1–2 business days): $14.99",
         "Alaska & Hawaii: Standard shipping rates apply; delivery may take 5–7 business days",
       ],
@@ -155,7 +155,7 @@ export const refundPolicy = {
     },
     {
       title: "Contact Us",
-      content: `Questions about refunds? Reach our team at ${company.email} Monday through Friday, 9am–6pm EST.`,
+      content: `Questions about refunds? Reach our team at ${company.email} Monday through Friday, 9am–6pm CST.`,
     },
   ],
 };
@@ -196,7 +196,7 @@ export const privacyPolicy = {
       content:
         "You may request access to, correction of, or deletion of your personal data at any time by contacting us at " +
         company.email +
-        ". New Jersey residents have additional rights under applicable state privacy laws.",
+        ". Iowa residents have additional rights under applicable state privacy laws.",
     },
     {
       title: "Contact",
@@ -234,7 +234,7 @@ export const termsPolicy = {
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the State of New Jersey, United States. Any disputes shall be resolved in the courts of Howell, New Jersey.",
+        "These terms are governed by the laws of the State of Iowa, United States. Any disputes shall be resolved in the courts of Peosta, Iowa.",
     },
   ],
 };

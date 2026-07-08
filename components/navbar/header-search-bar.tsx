@@ -46,7 +46,7 @@ export function HeaderSearchBar({ className }: HeaderSearchBarProps) {
         <div className="relative">
           <button
             type="submit"
-            className="absolute left-3 top-1/2 z-10 -translate-y-1/2 text-primary/70 transition-colors hover:text-primary"
+            className="absolute left-3.5 top-1/2 z-10 -translate-y-1/2 text-primary/60 transition-colors hover:text-primary"
             aria-label="Search products"
           >
             <Search className="h-4 w-4" />
@@ -54,7 +54,7 @@ export function HeaderSearchBar({ className }: HeaderSearchBarProps) {
           <Input
             type="search"
             placeholder="Search electronics, home, beauty, toys & more..."
-            className="h-11 w-full rounded-lg border-border bg-muted/40 pl-10 pr-4 text-sm shadow-sm focus-visible:ring-primary/25"
+            className="h-12 w-full rounded-xl border-border/80 bg-muted/50 pl-11 pr-4 text-sm shadow-none focus-visible:ring-primary/25"
             value={searchQuery}
             onChange={(e) => {
               setSearchQuery(e.target.value);

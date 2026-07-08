@@ -1,21 +1,21 @@
 export const company = {
-  name: "CASTALDO ENTERPRISES LLC",
-  tagline: "Curated Products For Modern Living.",
+  name: "CJOY STORE LLC",
+  tagline: "Designed Around Everyday Living.",
   description:
-    "CASTALDO ENTERPRISES LLC is a curated lifestyle marketplace offering thoughtfully selected products for every room, every lifestyle, and every season — premium quality with an editorial sensibility.",
-  email: "castaldoenterprisesllc@gmail.com",
+    "CJOY STORE LLC is a modern lifestyle retailer offering thoughtfully curated essentials — from home and electronics to beauty, fashion, and family favorites — designed for bright, elevated everyday living.",
+  email: "cjoystorellc@gmail.com",
   address: {
-    street: "12 HEDGEWOOD RD",
-    city: "HOWELL",
-    state: "NJ",
+    street: "8264 KALB RIDGE STREET",
+    city: "PEOSTA",
+    state: "IA",
     zip: "",
     country: "United States",
   },
   social: {
-    facebook: "https://facebook.com/castaldoenterprisesllc",
-    twitter: "https://twitter.com/castaldoenterprisesllc",
-    pinterest: "https://pinterest.com/castaldoenterprisesllc",
+    facebook: "https://facebook.com/cjoystorellc",
+    twitter: "https://twitter.com/cjoystorellc",
+    pinterest: "https://pinterest.com/cjoystorellc",
   },
-  hours: "Mon–Fri: 9am–6pm EST",
-  copyright: `© ${new Date().getFullYear()} CASTALDO ENTERPRISES LLC. All rights reserved.`,
+  hours: "Mon–Fri: 9am–6pm CST",
+  copyright: `© ${new Date().getFullYear()} CJOY STORE LLC. All rights reserved.`,
 };

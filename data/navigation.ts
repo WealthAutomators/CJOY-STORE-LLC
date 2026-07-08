@@ -1,21 +1,20 @@
 import { NavLink } from "@/types";
 
-export const leftNavLinks: NavLink[] = [
-  { label: "Shop", href: "/shop" },
+export const navigationLinks: NavLink[] = [
+  { label: "Home", href: "/" },
   { label: "Collections", href: "/categories" },
-  { label: "New", href: "/new-arrivals" },
-];
-
-export const rightNavLinks: NavLink[] = [
-  { label: "About", href: "/about" },
-  { label: "Support", href: "/faq" },
+  { label: "Shop", href: "/shop" },
+  { label: "New Arrivals", href: "/new-arrivals" },
+  { label: "Best Sellers", href: "/best-sellers" },
+  { label: "Deals", href: "/shop?sale=true" },
   { label: "Contact", href: "/contact" },
 ];
 
-/** Combined links for mobile menu and any legacy consumers */
-export const navigationLinks: NavLink[] = [...leftNavLinks, ...rightNavLinks];
+/** Kept for backwards compatibility with any remaining references */
+export const leftNavLinks: NavLink[] = navigationLinks.slice(0, 4);
+export const rightNavLinks: NavLink[] = navigationLinks.slice(4);
 
-export const announcementText = "";
+export const announcementText = "Free Shipping On Orders Over $50";
 
 export const utilityBarLinks: { label: string; href: string }[] = [];
 
@@ -25,9 +24,27 @@ export const footerLinks = {
     { label: "Collections", href: "/categories" },
     { label: "New Arrivals", href: "/new-arrivals" },
     { label: "Best Sellers", href: "/best-sellers" },
+    { label: "Deals", href: "/shop?sale=true" },
     { label: "Electronics", href: "/categories/electronics" },
-    { label: "Home & Kitchen", href: "/categories/home-kitchen" },
   ],
+  customerCare: [
+    { label: "FAQs", href: "/faq" },
+    { label: "Shipping", href: "/shipping" },
+    { label: "Returns", href: "/returns" },
+    { label: "Track Order", href: "/track-order" },
+    { label: "Contact Us", href: "/contact" },
+  ],
+  policies: [
+    { label: "Privacy Policy", href: "/privacy" },
+    { label: "Terms & Conditions", href: "/terms" },
+    { label: "Refund Policy", href: "/refund" },
+    { label: "About Us", href: "/about" },
+  ],
+  contact: [
+    { label: "Contact Us", href: "/contact" },
+    { label: "About Us", href: "/about" },
+  ],
+  /** Kept for backwards compatibility */
   support: [
     { label: "FAQs", href: "/faq" },
     { label: "Shipping", href: "/shipping" },
@@ -37,11 +54,6 @@ export const footerLinks = {
     { label: "Privacy", href: "/privacy" },
     { label: "Terms", href: "/terms" },
   ],
-  contact: [
-    { label: "Contact Us", href: "/contact" },
-    { label: "About Us", href: "/about" },
-  ],
-  /** Kept for backwards compatibility with any remaining references */
   marketplace: [
     { label: "Shop All", href: "/shop" },
     { label: "Collections", href: "/categories" },
@@ -53,12 +65,6 @@ export const footerLinks = {
     { label: "Shipping", href: "/shipping" },
     { label: "Returns", href: "/returns" },
     { label: "Track Order", href: "/track-order" },
-  ],
-  policies: [
-    { label: "Privacy Policy", href: "/privacy" },
-    { label: "Terms & Conditions", href: "/terms" },
-    { label: "Refund Policy", href: "/refund" },
-    { label: "About Us", href: "/about" },
   ],
 };
 

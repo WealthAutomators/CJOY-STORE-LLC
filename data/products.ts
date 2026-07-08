@@ -19,7 +19,7 @@ export const products: Product[] = [
     badge: "Sale",
     featured: true,
     bestseller: true,
-    sku: "CAST-EL-001",
+    sku: "CJ-EL-001",
   },
   {
     id: "p2",
@@ -37,7 +37,7 @@ export const products: Product[] = [
     stock: 85,
     featured: true,
     bestseller: true,
-    sku: "CAST-EL-002",
+    sku: "CJ-EL-002",
   },
   {
     id: "p3",
@@ -53,7 +53,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 156,
     stock: 60,
-    sku: "CAST-EL-003",
+    sku: "CJ-EL-003",
   },
   {
     id: "p4",
@@ -73,7 +73,7 @@ export const products: Product[] = [
     badge: "Sale",
     featured: true,
     bestseller: true,
-    sku: "CAST-HK-001",
+    sku: "CJ-HK-001",
   },
   {
     id: "p5",
@@ -93,7 +93,7 @@ export const products: Product[] = [
     badge: "Sale",
     featured: true,
     bestseller: true,
-    sku: "CAST-HK-002",
+    sku: "CJ-HK-002",
   },
   {
     id: "p6",
@@ -110,7 +110,7 @@ export const products: Product[] = [
     reviews: 189,
     stock: 55,
     featured: true,
-    sku: "CAST-HK-003",
+    sku: "CJ-HK-003",
   },
   {
     id: "p7",
@@ -130,7 +130,7 @@ export const products: Product[] = [
     badge: "Sale",
     featured: true,
     bestseller: true,
-    sku: "CAST-BA-001",
+    sku: "CJ-BA-001",
   },
   {
     id: "p8",
@@ -146,7 +146,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 143,
     stock: 110,
-    sku: "CAST-BA-002",
+    sku: "CJ-BA-002",
   },
   {
     id: "p9",
@@ -164,7 +164,7 @@ export const products: Product[] = [
     stock: 65,
     featured: true,
     bestseller: true,
-    sku: "CAST-ET-001",
+    sku: "CJ-ET-001",
   },
   {
     id: "p10",
@@ -181,7 +181,7 @@ export const products: Product[] = [
     reviews: 124,
     stock: 40,
     newArrival: true,
-    sku: "CAST-ET-002",
+    sku: "CJ-ET-002",
   },
   {
     id: "p11",
@@ -201,7 +201,7 @@ export const products: Product[] = [
     badge: "Sale",
     featured: true,
     bestseller: true,
-    sku: "CAST-PT-001",
+    sku: "CJ-PT-001",
   },
   {
     id: "p12",
@@ -217,7 +217,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 98,
     stock: 75,
-    sku: "CAST-PT-002",
+    sku: "CJ-PT-002",
   },
   {
     id: "p13",
@@ -234,7 +234,7 @@ export const products: Product[] = [
     reviews: 213,
     stock: 80,
     newArrival: true,
-    sku: "CAST-BT-001",
+    sku: "CJ-BT-001",
   },
   {
     id: "p14",
@@ -250,7 +250,7 @@ export const products: Product[] = [
     rating: 4.4,
     reviews: 167,
     stock: 95,
-    sku: "CAST-BT-002",
+    sku: "CJ-BT-002",
   },
   {
     id: "p15",
@@ -268,7 +268,7 @@ export const products: Product[] = [
     stock: 100,
     featured: true,
     bestseller: true,
-    sku: "CAST-SP-001",
+    sku: "CJ-SP-001",
   },
   {
     id: "p16",
@@ -284,7 +284,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 234,
     stock: 130,
-    sku: "CAST-SP-002",
+    sku: "CJ-SP-002",
   },
   {
     id: "p17",
@@ -301,7 +301,7 @@ export const products: Product[] = [
     reviews: 178,
     stock: 85,
     featured: true,
-    sku: "CAST-OF-001",
+    sku: "CJ-OF-001",
   },
   {
     id: "p18",
@@ -317,7 +317,7 @@ export const products: Product[] = [
     rating: 4.4,
     reviews: 112,
     stock: 150,
-    sku: "CAST-OF-002",
+    sku: "CJ-OF-002",
   },
   {
     id: "p19",
@@ -333,7 +333,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 156,
     stock: 120,
-    sku: "CAST-FA-001",
+    sku: "CJ-FA-001",
   },
   {
     id: "p20",
@@ -351,7 +351,7 @@ export const products: Product[] = [
     reviews: 89,
     stock: 200,
     badge: "Sale",
-    sku: "CAST-FA-002",
+    sku: "CJ-FA-002",
   },
   {
     id: "p21",
@@ -368,7 +368,7 @@ export const products: Product[] = [
     reviews: 267,
     stock: 35,
     newArrival: true,
-    sku: "CAST-BB-001",
+    sku: "CJ-BB-001",
   },
   {
     id: "p22",
@@ -384,7 +384,7 @@ export const products: Product[] = [
     rating: 4.8,
     reviews: 198,
     stock: 110,
-    sku: "CAST-BB-002",
+    sku: "CJ-BB-002",
   },
   {
     id: "p23",
@@ -400,7 +400,7 @@ export const products: Product[] = [
     rating: 4.6,
     reviews: 145,
     stock: 80,
-    sku: "CAST-TG-001",
+    sku: "CJ-TG-001",
   },
   {
     id: "p24",
@@ -416,7 +416,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 87,
     stock: 55,
-    sku: "CAST-TG-002",
+    sku: "CJ-TG-002",
   },
   {
     id: "p25",
@@ -433,7 +433,7 @@ export const products: Product[] = [
     reviews: 203,
     stock: 95,
     newArrival: true,
-    sku: "CAST-HW-001",
+    sku: "CJ-HW-001",
   },
   {
     id: "p26",
@@ -449,7 +449,7 @@ export const products: Product[] = [
     rating: 4.5,
     reviews: 176,
     stock: 70,
-    sku: "CAST-HW-002",
+    sku: "CJ-HW-002",
   },
   {
     id: "p27",
@@ -469,7 +469,7 @@ export const products: Product[] = [
     badge: "Sale",
     featured: true,
     bestseller: true,
-    sku: "CAST-GM-001",
+    sku: "CJ-GM-001",
   },
   {
     id: "p28",
@@ -486,7 +486,7 @@ export const products: Product[] = [
     reviews: 198,
     stock: 80,
     featured: true,
-    sku: "CAST-GM-002",
+    sku: "CJ-GM-002",
   },
   {
     id: "p29",
@@ -505,7 +505,7 @@ export const products: Product[] = [
     stock: 45,
     badge: "Sale",
     newArrival: true,
-    sku: "CAST-GM-003",
+    sku: "CJ-GM-003",
   },
   {
     id: "p30",
@@ -522,7 +522,7 @@ export const products: Product[] = [
     reviews: 124,
     stock: 90,
     newArrival: true,
-    sku: "CAST-GM-004",
+    sku: "CJ-GM-004",
   },
 ];
 

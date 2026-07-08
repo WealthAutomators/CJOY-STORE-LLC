@@ -1,11 +1,11 @@
 export const brandColors = {
-  primary: "#18181B",
-  secondary: "#C08457",
-  accent: "#8B5CF6",
-  background: "#FCFCFC",
+  primary: "#0F4C81",
+  secondary: "#D4A017",
+  accent: "#6EE7F2",
+  background: "#FCFCFD",
   card: "#FFFFFF",
-  muted: "#F5F5F5",
+  muted: "#F4F7FA",
   border: "#ECECEC",
-  foreground: "#18181B",
-  mutedForeground: "#71717A",
+  foreground: "#111827",
+  mutedForeground: "#6B7280",
 };

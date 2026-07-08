@@ -21,11 +21,11 @@ export function Newsletter() {
   return (
     <section className="bg-primary py-20 md:py-28">
       <Container>
-        <div className="mx-auto max-w-xl text-center">
-          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="text-3xl font-semibold tracking-tight text-white md:text-4xl lg:text-5xl">
             {newsletter.title}
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-white/70 md:text-lg">
+          <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-white/75 md:text-lg">
             {newsletter.description}
           </p>
           {submitted ? (
@@ -43,12 +43,12 @@ export function Newsletter() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="h-12 flex-1 rounded-[6px] border-white/15 bg-white/5 text-white placeholder:text-white/40 focus-visible:ring-secondary/40"
+                className="h-12 flex-1 rounded-xl border-white/15 bg-white/10 text-white placeholder:text-white/45 focus-visible:ring-secondary/40"
               />
               <Button
                 type="submit"
                 size="lg"
-                className="shrink-0 bg-secondary text-white hover:bg-accent hover:text-white"
+                className="shrink-0 bg-secondary text-white hover:bg-accent hover:text-primary"
               >
                 {newsletter.buttonText}
               </Button>

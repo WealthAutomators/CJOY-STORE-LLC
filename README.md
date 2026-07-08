@@ -1,8 +1,8 @@
-# CASTALDO ENTERPRISES LLC
+# CJOY STORE LLC
 
-Next.js ecommerce storefront for **CASTALDO ENTERPRISES LLC**.
+Next.js ecommerce storefront for **CJOY STORE LLC**.
 
-CASTALDO ENTERPRISES LLC — *Curated Products For Modern Living.* — is a premium lifestyle marketplace for electronics, home essentials, beauty, fashion, and more. Brand assets, colors, copy, and product data are data-driven, so the storefront can be re-themed without rewriting components.
+CJOY STORE LLC — *Designed Around Everyday Living.* — is a premium modern lifestyle retailer for electronics, home essentials, beauty, fashion, and more. Brand assets, colors, copy, and product data are data-driven, so the storefront can be re-themed without rewriting components.
 
 ## Stack
 

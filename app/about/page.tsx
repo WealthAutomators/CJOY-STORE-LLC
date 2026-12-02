@@ -31,7 +31,7 @@ export default function AboutPage() {
               we curate a bright, modern collection that balances form, function, and lasting quality.
             </p>
             <p className="mt-4">
-              Based in Peosta, Iowa, we partner with trusted suppliers to offer premium products
+              We partner with trusted suppliers to offer premium products
               without compromise. Every piece in our catalog is chosen with intention, and our team
               is dedicated to making your shopping experience welcoming, clear, and effortless from
               browsing to checkout.
